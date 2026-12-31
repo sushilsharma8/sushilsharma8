@@ -158,11 +158,11 @@ timeline
 **🎬 ContentBridge**
 *AI Content Repurposing Platform*
 
-Converts YouTube videos into scripts, production guides, and content ideas using LLM-powered processing. Full Stripe subscriptions with usage-based rate limiting and Supabase-based auth.
+Turns YouTube videos into scripts, production guides, and content ideas using Google Gemini. Supabase sign-in with row-level security, and Razorpay payments.
 
-`FastAPI` `PostgreSQL` `Supabase` `Stripe` `YouTube API` `OpenAI`
+`Next.js` `TypeScript` `Supabase` `Gemini` `Razorpay`
 
-[🔗 View on GitHub](https://github.com/sushilsharma8)
+[🚀 Try it live](https://youtubetoblogmvp.vercel.app)
 
 </td>
 <td width="50%" valign="top">
@@ -170,11 +170,11 @@ Converts YouTube videos into scripts, production guides, and content ideas using
 **🎭 Dialogue Genie**
 *AI Movie Character Chatbot*
 
-Chat with movie characters using RAG architecture and FAISS vector search for context-aware responses. Redis caching cut response latency by 40%, with Prometheus + Grafana observability.
+Chat with movie characters using RAG: FAISS vector search finds related script lines, and Gemini answers in character. The embedding model runs inside the app with ONNX Runtime.
 
-`FastAPI` `RAG` `FAISS` `GPT-4` `Gemini` `Redis` `Grafana`
+`Python` `FastAPI` `RAG` `FAISS` `ONNX Runtime` `Gemini`
 
-[🔗 View on GitHub](https://github.com/sushilsharma8)
+[🚀 Try it live](https://dialogue-genie.vercel.app) · [🔗 View on GitHub](https://github.com/sushilsharma8/ai-movie-chatbot)
 
 </td>
 </tr>
