@@ -93,18 +93,16 @@ class Sushil:
 ```mermaid
 timeline
     title Career Timeline
-    Feb 2024 : Software Developer — Kenko AI
+    Feb 2024 : Software Engineer — Kenko AI
              : Email automation · WebSockets · -85% bounce rate
-    Dec 2024 : Python Developer (Freelance) — Centocode Technologies
+    Mar 2025 : Python Developer — CentoCode
              : RAG pipelines · FAISS · Semantic search
-    May 2025 : Backend Developer — DharmikVibes
-             : Multi-module SaaS · Django · Razorpay
-    Oct 2025 : AI Engineer — IdeaClan (FabFunnel)
+    Oct 2025 : AI Engineer / SDE-2 — IdeaClan (FabFunnel)
              : Genie 2.0 · TikTok Launch microservice · Present
 ```
 
 <details>
-<summary><b>🚀 AI Engineer @ IdeaClan (FabFunnel) — Oct 2025 – Present</b></summary>
+<summary><b>🚀 AI Engineer / SDE-2 @ IdeaClan (FabFunnel) — Oct 2025 – Present</b></summary>
 <br/>
 
 - Built **Genie 2.0**, a creative automation platform generating optimized ad creatives (images, UGC videos, storytelling ads) via automated AI workflows.
@@ -115,18 +113,7 @@ timeline
 </details>
 
 <details>
-<summary><b>🏗️ Backend Developer @ DharmikVibes — May 2025 – Oct 2025</b></summary>
-<br/>
-
-- Architected a multi-module SaaS platform (temple management, astrologer services, travel booking) using Django, PostgreSQL, and Docker.
-- Integrated Astrology APIs for horoscope generation, kundli analysis, and AI-powered recommendations.
-- Implemented Razorpay payments with full transaction lifecycle management.
-- Improved API response times by **40%** through query optimization.
-
-</details>
-
-<details>
-<summary><b>🔍 Python Developer (Freelance) @ Centocode Technologies — Dec 2024 – Apr 2025</b></summary>
+<summary><b>🔍 Python Developer @ CentoCode — Mar 2025 – Oct 2025</b></summary>
 <br/>
 
 - Built semantic search services using OpenAI Embeddings and FAISS with adaptive chunking strategies.
@@ -137,7 +124,7 @@ timeline
 </details>
 
 <details>
-<summary><b>✉️ Software Developer @ Kenko AI — Feb 2024 – Nov 2024</b></summary>
+<summary><b>✉️ Software Engineer @ Kenko AI — Feb 2024 – Mar 2025</b></summary>
 <br/>
 
 - Built email automation infrastructure with SendGrid and Celery — **99.9%** delivery reliability.
